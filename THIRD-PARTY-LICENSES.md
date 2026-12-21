@@ -53,7 +53,7 @@ No third-party files are known in this repository.
 | [accepts](https://www.npmjs.com/package/accepts/v/1.3.8) | 1.3.8 | npm | MIT | [167b1b8a28](#text-167b1b8a28) |
 | [acorn](https://www.npmjs.com/package/acorn/v/8.11.3) | 8.11.3 | npm | MIT | [d7838cc2ff](#text-d7838cc2ff) |
 | [acorn-walk](https://www.npmjs.com/package/acorn-walk/v/8.3.2) | 8.3.2 | npm | MIT | [5d6215bb70](#text-5d6215bb70) |
-| [agent-base](https://www.npmjs.com/package/agent-base/v/6.0.2) | 6.0.2 | npm | MIT | none in the package |
+| [agent-base](https://www.npmjs.com/package/agent-base/v/6.0.2) | 6.0.2 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [ansi-regex](https://www.npmjs.com/package/ansi-regex/v/5.0.1) | 5.0.1 | npm | MIT | [27c00024b6](#text-27c00024b6) |
 | [ansi-regex](https://www.npmjs.com/package/ansi-regex/v/6.2.2) | 6.2.2 | npm | MIT | [6d0ffe2432](#text-6d0ffe2432) |
 | [ansi-styles](https://www.npmjs.com/package/ansi-styles/v/4.3.0) | 4.3.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
@@ -91,14 +91,14 @@ No third-party files are known in this repository.
 | [combined-stream](https://www.npmjs.com/package/combined-stream/v/1.0.8) | 1.0.8 | npm | MIT | [3bff9193e5](#text-3bff9193e5) |
 | [concat-map](https://www.npmjs.com/package/concat-map/v/0.0.1) | 0.0.1 | npm | MIT | [3a0e5d4f54](#text-3a0e5d4f54) |
 | [concat-stream](https://www.npmjs.com/package/concat-stream/v/1.6.2) | 1.6.2 | npm | MIT | [fd3840f69e](#text-fd3840f69e) |
-| [consola](https://www.npmjs.com/package/consola/v/2.15.3) | 2.15.3 | npm | MIT | none in the package |
+| [consola](https://www.npmjs.com/package/consola/v/2.15.3) | 2.15.3 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [console-control-strings](https://www.npmjs.com/package/console-control-strings/v/1.1.0) | 1.1.0 | npm | ISC | [43105b4ac5](#text-43105b4ac5) |
 | [content-disposition](https://www.npmjs.com/package/content-disposition/v/0.5.4) | 0.5.4 | npm | MIT | [27ae2f0c0e](#text-27ae2f0c0e) |
 | [content-type](https://www.npmjs.com/package/content-type/v/1.0.5) | 1.0.5 | npm | MIT | [7cdcc9d98f](#text-7cdcc9d98f) |
 | [cookie](https://www.npmjs.com/package/cookie/v/0.4.1) | 0.4.1 | npm | MIT | [fb8efe7d38](#text-fb8efe7d38) |
 | [cookie](https://www.npmjs.com/package/cookie/v/0.7.1) | 0.7.1 | npm | MIT | [fb8efe7d38](#text-fb8efe7d38) |
 | [cookie-parser](https://www.npmjs.com/package/cookie-parser/v/1.4.6) | 1.4.6 | npm | MIT | [5485e4694d](#text-5485e4694d) |
-| [cookie-signature](https://www.npmjs.com/package/cookie-signature/v/1.0.6) | 1.0.6 | npm | MIT | none in the package |
+| [cookie-signature](https://www.npmjs.com/package/cookie-signature/v/1.0.6) | 1.0.6 | npm | MIT | [2a5628ec80](#text-2a5628ec80) |
 | [core-util-is](https://www.npmjs.com/package/core-util-is/v/1.0.3) | 1.0.3 | npm | MIT | [db639e83de](#text-db639e83de) |
 | [cors](https://www.npmjs.com/package/cors/v/2.8.5) | 2.8.5 | npm | MIT | [2821e3501d](#text-2821e3501d) |
 | [countries-list](https://www.npmjs.com/package/countries-list/v/3.1.0) | 3.1.0 | npm | MIT | [44a35a1e7e](#text-44a35a1e7e) |
@@ -137,7 +137,7 @@ No third-party files are known in this repository.
 | [form-data](https://www.npmjs.com/package/form-data/v/4.0.0) | 4.0.0 | npm | MIT | [de87a8da34](#text-de87a8da34) |
 | [forwarded](https://www.npmjs.com/package/forwarded/v/0.2.0) | 0.2.0 | npm | MIT | [27ae2f0c0e](#text-27ae2f0c0e) |
 | [fresh](https://www.npmjs.com/package/fresh/v/0.5.2) | 0.5.2 | npm | MIT | [73d680a835](#text-73d680a835) |
-| [fs](https://www.npmjs.com/package/fs/v/0.0.1-security) | 0.0.1-security | npm | ISC | none in the package |
+| [fs](https://www.npmjs.com/package/fs/v/0.0.1-security) | 0.0.1-security | npm | ISC | none in the package; general text: [ISC](https://spdx.org/licenses/ISC.html) |
 | [fs-minipass](https://www.npmjs.com/package/fs-minipass/v/2.1.0) | 2.1.0 | npm | ISC | [338948ed75](#text-338948ed75) |
 | [fs.realpath](https://www.npmjs.com/package/fs.realpath/v/1.0.0) | 1.0.0 | npm | ISC | [e1ed378098](#text-e1ed378098) |
 | [function-bind](https://www.npmjs.com/package/function-bind/v/1.1.2) | 1.1.2 | npm | MIT | [0b58313ec7](#text-0b58313ec7) |
@@ -154,14 +154,14 @@ No third-party files are known in this repository.
 | [has-unicode](https://www.npmjs.com/package/has-unicode/v/2.0.1) | 2.0.1 | npm | ISC | [43105b4ac5](#text-43105b4ac5) |
 | [hasown](https://www.npmjs.com/package/hasown/v/2.0.2) | 2.0.2 | npm | MIT | [0dd525732c](#text-0dd525732c) |
 | [http-errors](https://www.npmjs.com/package/http-errors/v/2.0.0) | 2.0.0 | npm | MIT | [c3d9ee39f8](#text-c3d9ee39f8) |
-| [https-proxy-agent](https://www.npmjs.com/package/https-proxy-agent/v/5.0.1) | 5.0.1 | npm | MIT | none in the package |
+| [https-proxy-agent](https://www.npmjs.com/package/https-proxy-agent/v/5.0.1) | 5.0.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [iconv-lite](https://www.npmjs.com/package/iconv-lite/v/0.4.24) | 0.4.24 | npm | MIT | [2260abee78](#text-2260abee78) |
 | [inflight](https://www.npmjs.com/package/inflight/v/1.0.6) | 1.0.6 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [inherits](https://www.npmjs.com/package/inherits/v/2.0.3) | 2.0.3 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [inherits](https://www.npmjs.com/package/inherits/v/2.0.4) | 2.0.4 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [ipaddr.js](https://www.npmjs.com/package/ipaddr.js/v/1.9.1) | 1.9.1 | npm | MIT | [bcd2c2778c](#text-bcd2c2778c) |
 | [is-fullwidth-code-point](https://www.npmjs.com/package/is-fullwidth-code-point/v/3.0.0) | 3.0.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
-| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | none in the package |
+| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | [ce22d78fcb](#text-ce22d78fcb) |
 | [iterare](https://www.npmjs.com/package/iterare/v/1.2.1) | 1.2.1 | npm | ISC | [c850520557](#text-c850520557) |
 | [jose](https://www.npmjs.com/package/jose/v/4.15.9) | 4.15.9 | npm | MIT | [376023a44f](#text-376023a44f) |
 | [js-yaml](https://www.npmjs.com/package/js-yaml/v/4.1.0) | 4.1.0 | npm | MIT | [e9b4680b70](#text-e9b4680b70) |
@@ -224,8 +224,8 @@ No third-party files are known in this repository.
 | [pg-int8](https://www.npmjs.com/package/pg-int8/v/1.0.1) | 1.0.1 | npm | ISC | [09b57360cf](#text-09b57360cf) |
 | [pg-pool](https://www.npmjs.com/package/pg-pool/v/3.14.0) | 3.14.0 | npm | MIT | [9ff6792f49](#text-9ff6792f49) |
 | [pg-protocol](https://www.npmjs.com/package/pg-protocol/v/1.15.0) | 1.15.0 | npm | MIT | [6467f888e6](#text-6467f888e6) |
-| [pg-types](https://www.npmjs.com/package/pg-types/v/2.2.0) | 2.2.0 | npm | MIT | none in the package |
-| [pgpass](https://www.npmjs.com/package/pgpass/v/1.0.5) | 1.0.5 | npm | MIT | none in the package |
+| [pg-types](https://www.npmjs.com/package/pg-types/v/2.2.0) | 2.2.0 | npm | MIT | [0dea3bd793](#text-0dea3bd793) |
+| [pgpass](https://www.npmjs.com/package/pgpass/v/1.0.5) | 1.0.5 | npm | MIT | [5a15ea07ca](#text-5a15ea07ca) |
 | [picomatch](https://www.npmjs.com/package/picomatch/v/3.0.1) | 3.0.1 | npm | MIT | [f4737cc209](#text-f4737cc209) |
 | [picomatch](https://www.npmjs.com/package/picomatch/v/4.0.5) | 4.0.5 | npm | MIT | [f4737cc209](#text-f4737cc209) |
 | [postgres-array](https://www.npmjs.com/package/postgres-array/v/2.0.0) | 2.0.0 | npm | MIT | [ad9b34eaa2](#text-ad9b34eaa2) |
@@ -237,7 +237,7 @@ No third-party files are known in this repository.
 | [proxy-addr](https://www.npmjs.com/package/proxy-addr/v/2.0.7) | 2.0.7 | npm | MIT | [26d913ddc4](#text-26d913ddc4) |
 | [proxy-from-env](https://www.npmjs.com/package/proxy-from-env/v/1.1.0) | 1.1.0 | npm | MIT | [e978827e0a](#text-e978827e0a) |
 | [qs](https://www.npmjs.com/package/qs/v/6.13.0) | 6.13.0 | npm | BSD-3-Clause | [1c88c68774](#text-1c88c68774) |
-| [randombytes](https://www.npmjs.com/package/randombytes/v/2.0.3) | 2.0.3 | npm | MIT | none in the package |
+| [randombytes](https://www.npmjs.com/package/randombytes/v/2.0.3) | 2.0.3 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [randomstring](https://www.npmjs.com/package/randomstring/v/1.3.0) | 1.3.0 | npm | MIT | [79fc2b7af6](#text-79fc2b7af6) |
 | [range-parser](https://www.npmjs.com/package/range-parser/v/1.2.1) | 1.2.1 | npm | MIT | [62e919d281](#text-62e919d281) |
 | [raw-body](https://www.npmjs.com/package/raw-body/v/2.5.2) | 2.5.2 | npm | MIT | [0bbfc03083](#text-0bbfc03083) |
@@ -276,16 +276,16 @@ No third-party files are known in this repository.
 | [tar](https://www.npmjs.com/package/tar/v/6.2.0) | 6.2.0 | npm | ISC | [338948ed75](#text-338948ed75) |
 | [tinyglobby](https://www.npmjs.com/package/tinyglobby/v/0.2.17) | 0.2.17 | npm | MIT | [698eb3c37b](#text-698eb3c37b) |
 | [toidentifier](https://www.npmjs.com/package/toidentifier/v/1.0.1) | 1.0.1 | npm | MIT | [b3bebfba62](#text-b3bebfba62) |
-| [tr46](https://www.npmjs.com/package/tr46/v/0.0.3) | 0.0.3 | npm | MIT | none in the package |
+| [tr46](https://www.npmjs.com/package/tr46/v/0.0.3) | 0.0.3 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [ts-node](https://www.npmjs.com/package/ts-node/v/10.9.2) | 10.9.2 | npm | MIT | [b5e1137bc1](#text-b5e1137bc1) [60b17be5d0](#text-60b17be5d0) |
 | [tslib](https://www.npmjs.com/package/tslib/v/2.6.2) | 2.6.2 | npm | 0BSD | [6e38f558fa](#text-6e38f558fa) |
 | [tslib](https://www.npmjs.com/package/tslib/v/2.8.1) | 2.8.1 | npm | 0BSD | [6e38f558fa](#text-6e38f558fa) |
 | [type-is](https://www.npmjs.com/package/type-is/v/1.6.18) | 1.6.18 | npm | MIT | [c4717edb43](#text-c4717edb43) |
 | [typedarray](https://www.npmjs.com/package/typedarray/v/0.0.6) | 0.0.6 | npm | MIT | [f388469eea](#text-f388469eea) |
-| [typeorm](https://www.npmjs.com/package/typeorm/v/1.1.0) | 1.1.0 | npm | MIT | none in the package |
+| [typeorm](https://www.npmjs.com/package/typeorm/v/1.1.0) | 1.1.0 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [typescript](https://www.npmjs.com/package/typescript/v/5.3.3) | 5.3.3 | npm | Apache-2.0 | [da0ea95561](#text-da0ea95561) |
 | [uid](https://www.npmjs.com/package/uid/v/2.0.2) | 2.0.2 | npm | MIT | [c30b556884](#text-c30b556884) |
-| [undici-types](https://www.npmjs.com/package/undici-types/v/5.26.5) | 5.26.5 | npm | MIT | none in the package |
+| [undici-types](https://www.npmjs.com/package/undici-types/v/5.26.5) | 5.26.5 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [unpipe](https://www.npmjs.com/package/unpipe/v/1.0.0) | 1.0.0 | npm | MIT | [33d6d64180](#text-33d6d64180) |
 | [util](https://www.npmjs.com/package/util/v/0.10.4) | 0.10.4 | npm | MIT | [c46469f989](#text-c46469f989) |
 | [util-deprecate](https://www.npmjs.com/package/util-deprecate/v/1.0.2) | 1.0.2 | npm | MIT | [451ee1b74e](#text-451ee1b74e) |
@@ -2394,6 +2394,37 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+### Text 2a5628ec80
+
+Of cookie-signature 1.0.6
+
+~~~text
+## License
+
+(The MIT License)
+
+Copyright (c) 2012 LearnBoost &lt;tj@learnboost.com&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 ### Text db639e83de
 
 Of core-util-is 1.0.3
@@ -3945,6 +3976,36 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ~~~
 
+### Text ce22d78fcb
+
+Of isarray 1.0.0
+
+~~~text
+## License
+
+(MIT)
+
+Copyright (c) 2013 Julian Gruber &lt;julian@juliangruber.com&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 ### Text c850520557
 
 Of iterare 1.2.1
@@ -5265,6 +5326,52 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+~~~
+
+### Text 0dea3bd793
+
+Of pg-types 2.2.0
+
+~~~text
+## license
+
+The MIT License (MIT)
+
+Copyright (c) 2014 Brian M. Carlson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+~~~
+
+### Text 5a15ea07ca
+
+Of pgpass 1.0.5
+
+~~~text
+## License
+
+Copyright (c) 2013-2016 Hannes Hörl
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
 ### Text f4737cc209
